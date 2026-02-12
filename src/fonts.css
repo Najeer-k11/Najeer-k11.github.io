@@ -1,0 +1,104 @@
+/* -------------------- OUTFIT -------------------- */
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Black.ttf") format("truetype");
+  font-weight: 900;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Light.ttf") format("truetype");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Medium.ttf") format("truetype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Outfit";
+  src: url("./assets/fonts/Outfit-Thin.ttf") format("truetype");
+  font-weight: 100;
+}
+
+/* -------------------- SANSATION -------------------- */
+
+@font-face {
+  font-family: "Sansation";
+  src: url("./assets/fonts/Sansation-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Sansation";
+  src: url("./assets/fonts/Sansation-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Sansation";
+  src: url("./assets/fonts/Sansation-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Sansation";
+  src: url("./assets/fonts/Sansation-Light.ttf") format("truetype");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Sansation";
+  src: url("./assets/fonts/Sansation-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Sansation";
+  src: url("./assets/fonts/Sansation-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+/* -------------------- ZENDOTS -------------------- */
+
+@font-face {
+  font-family: "ZenDots";
+  src: url("./assets/fonts/ZenDots-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
