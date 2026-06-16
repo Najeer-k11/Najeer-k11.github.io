@@ -1,4 +1,5 @@
-import React, { useEffect, useRef, useState } from 'react'
+import React, { useEffect, useRef } from 'react'
+import { gsap, prefersReducedMotion } from '../lib/gsap'
 
 interface TechItem {
   name: string
@@ -6,125 +7,90 @@ interface TechItem {
   color: string
 }
 
+const devicon = (p: string) => `https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${p}.svg`
+
 const techStack: TechItem[] = [
-  {
-    name: 'Flutter',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg',
-    color: '#02569B'
-  },
-  {
-    name: 'Python',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg',
-    color: '#3776AB'
-  },
-  {
-    name: 'React',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg',
-    color: '#61DAFB'
-  },
-  {
-    name: 'C++',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg',
-    color: '#00599C'
-  },
-  {
-    name: 'Java',
-    icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg',
-    color: '#007396'
-  }
+  { name: 'Flutter', icon: devicon('flutter/flutter-original'), color: '#02569B' },
+  { name: 'Dart', icon: devicon('dart/dart-original'), color: '#0175C2' },
+  { name: 'React', icon: devicon('react/react-original'), color: '#61DAFB' },
+  { name: 'TypeScript', icon: devicon('typescript/typescript-original'), color: '#3178C6' },
+  { name: 'Python', icon: devicon('python/python-original'), color: '#3776AB' },
+  { name: 'C++', icon: devicon('cplusplus/cplusplus-original'), color: '#00599C' },
+  { name: 'Java', icon: devicon('java/java-original'), color: '#EA2D2E' },
+  { name: 'Firebase', icon: devicon('firebase/firebase-plain'), color: '#FFCA28' },
 ]
 
+const marquee = ['Flutter', 'Dart', 'UI Engineering', 'React', 'TypeScript', 'Python', 'Animation', 'C++', 'Java', 'Firebase', 'Mobile', 'Design Systems']
+
 export const TechStack: React.FC = () => {
-  const [isVisible, setIsVisible] = useState(false)
-  const sectionRef = useRef<HTMLDivElement>(null)
+  const gridRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true)
-        }
-      },
-      { threshold: 0.1 }
-    )
-
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current)
-    }
-
-    return () => {
-      if (sectionRef.current) {
-        observer.unobserve(sectionRef.current)
-      }
-    }
+    const grid = gridRef.current
+    if (!grid || prefersReducedMotion()) return
+    const ctx = gsap.context(() => {
+      gsap.from(grid.children, {
+        y: 50,
+        opacity: 0,
+        duration: 0.8,
+        ease: 'power3.out',
+        stagger: 0.07,
+        scrollTrigger: { trigger: grid, start: 'top 85%', once: true },
+      })
+    }, grid)
+    return () => ctx.revert()
   }, [])
 
   return (
-    <div
-      ref={sectionRef}
-      className='scroll-section relative min-h-screen w-screen flex flex-col justify-center items-center px-6 py-20 overflow-hidden bg-[#121212] z-10'
-    >
+    <section id="stack" className="relative w-full scroll-mt-24 overflow-hidden py-28 sm:py-36">
+      {/* Marquee band */}
+      <div className="select-none border-y border-white/10 py-6">
+        <div className="marquee flex w-max gap-10 whitespace-nowrap">
+          {[...marquee, ...marquee].map((m, i) => (
+            <span
+              key={i}
+              className="font-[ZenDots] text-2xl uppercase tracking-wide text-[#EDE8E3]/80 sm:text-4xl"
+            >
+              {m}
+              <span className="mx-10 text-[#F03F24]">✦</span>
+            </span>
+          ))}
+        </div>
+      </div>
 
-      <div className='z-40 w-full max-w-6xl'>
-        {/* Section Header */}
-        <div className='text-center mb-16'>
-          <h2
-            className={`font-[ZenDots] text-4xl lg:text-5xl text-white mb-4 transition-all duration-1000 ${
-              isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}
-          >
-            TECH <span className='text-[#F03F24]'>STACK</span>
-          </h2>
-          <p
-            className={`font-[Outfit] text-lg opacity-70 transition-all duration-1000 delay-200 ${
-              isVisible ? 'opacity-70 translate-y-0' : 'opacity-0 translate-y-10'
-            }`}
-          >
-            Technologies I excel at
-          </p>
+      <div className="mx-auto mt-24 w-full max-w-7xl px-5 sm:px-8">
+        <div className="mb-14 flex items-center gap-4 font-[Outfit] text-xs uppercase tracking-[0.3em] text-[#F03F24]">
+          <span>(02)</span>
+          <span className="text-[#EDE8E3]/50">Toolkit</span>
         </div>
 
-        {/* Tech Stack Grid */}
-        <div className='grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-12'>
-          {techStack.map((tech, index) => (
+        <div
+          ref={gridRef}
+          className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/5 sm:grid-cols-3 lg:grid-cols-4"
+        >
+          {techStack.map((tech) => (
             <div
               key={tech.name}
-              className={`tech-item group flex flex-col items-center gap-4 transition-all duration-700 ${
-                isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-              }`}
-              style={{ transitionDelay: `${index * 100 + 300}ms` }}
+              data-cursor={tech.name}
+              className="group relative flex flex-col items-center justify-center gap-4 bg-[#0a0a0b] px-6 py-12 transition-colors duration-500 hover:bg-[#111]"
             >
-              {/* Tech Logo Container */}
               <div
-                className='relative w-24 h-24 lg:w-28 lg:h-28 bg-[#1a1a1a] border border-[#2a2a2a] rounded-2xl 
-                  flex items-center justify-center transition-all duration-500
-                  hover:scale-110 hover:border-[#F03F24] hover:shadow-[0_0_30px_rgba(240,63,36,0.3)]
-                  group-hover:rotate-6'
-              >
-                <img
-                  src={tech.icon}
-                  alt={tech.name}
-                  className='w-14 h-14 lg:w-16 lg:h-16 object-contain transition-all duration-500
-                    group-hover:scale-110'
-                />
-                
-                {/* Glow Effect on Hover */}
-                <div
-                  className='absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none'
-                  style={{
-                    background: `radial-gradient(circle at center, ${tech.color}15 0%, transparent 70%)`
-                  }}
-                ></div>
-              </div>
-
-              {/* Tech Name */}
-              <h3 className='font-[Outfit] text-lg font-semibold text-white group-hover:text-[#F03F24] transition-colors duration-300'>
+                className="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+                style={{ background: `radial-gradient(circle at center, ${tech.color}22 0%, transparent 70%)` }}
+              />
+              <img
+                src={tech.icon}
+                alt={tech.name}
+                loading="lazy"
+                className="relative h-12 w-12 object-contain grayscale transition-all duration-500 group-hover:scale-110 group-hover:grayscale-0 sm:h-14 sm:w-14"
+              />
+              <span className="relative font-[Outfit] text-sm font-medium text-[#EDE8E3]/70 transition-colors group-hover:text-[#EDE8E3]">
                 {tech.name}
-              </h3>
+              </span>
             </div>
           ))}
         </div>
       </div>
-    </div>
+    </section>
   )
 }

@@ -2,80 +2,102 @@
 @import "tailwindcss";
 
 html {
-  scroll-behavior: smooth;
   overflow-x: hidden;
-  scroll-snap-type: y proximity;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 body {
-  background-color: #121212;
+  background-color: #0a0a0b;
+  color: #ede8e3;
   overflow-x: hidden;
 }
 
-.noise-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.05'/%3E%3C/svg%3E");
-  pointer-events: none;
-  z-index: 1;
-  opacity: 0.3;
+/* Prevent font descenders (j, g, p, q, y) from being clipped by overflow-x.
+   Custom fonts like ZenDots and Outfit can have glyphs that extend beyond
+   the standard font ascent/descent box. */
+:where(h1, h2, h3, p, span, a, button)[class*="font-["] {
+  padding-block: 0.1em;
 }
 
-.halftone-pattern {
-  position: fixed;
-  width: 100%;
-  height: 100%;
-  background-image: radial-gradient(circle, #fff 1px, transparent 1px);
-  background-size: 10px 10px;
-
-  /* Highlight region near pointer */
-  mask-image: radial-gradient(circle 150px at var(--x) var(--y),
-      transparent 0%,
-      black 80%);
-  -webkit-mask-image: radial-gradient(circle 150px at var(--x) var(--y),
-      transparent 0%,
-      black 80%);
-
-  transition: mask-image 0.1s linear;
+/* Lenis controls scrolling; disable native smooth-scroll to avoid double easing. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
 }
 
+/* Hide the native cursor only where we render the custom one. */
+@media (pointer: fine) {
+  * {
+    cursor: none !important;
+  }
+}
+
+/* Marquee */
+.marquee {
+  animation: marquee 28s linear infinite;
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Custom text selection */
+::selection {
+  background: #f03f24;
+  color: #fff;
+}
+
+/* Thin scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0b;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f03f24;
+}
 
 .fade-in-text span {
   opacity: 0;
   display: inline-block;
   animation: fadeInUp 0.6s forwards;
 }
-
 @keyframes fadeInUp {
   from {
     opacity: 0;
     transform: translateY(10px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
 
-
-.cursor-glow {
-  position: fixed;
-  width: 250px;
-  height: 250px;
-  pointer-events: none;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(240, 63, 36, 0.35) 0%, transparent 70%);
-  filter: blur(40px);
-  transform: translate(50%, 50%);
-  z-index: 30;
-}
-
-/* Smooth scroll snap for sections */
-.scroll-section {
-  scroll-snap-align: start;
-  scroll-snap-stop: normal;
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    animation: none;
+  }
+  * {
+    cursor: auto !important;
+  }
 }
