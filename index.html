@@ -1,22 +1,102 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Venkata Najeer — App Developer & UI Engineer</title>
-<meta name="description" content="Venkata Najeer Kopparapu — App Developer & UI Engineer crafting expressive Flutter apps, reusable UI packages, and interfaces that feel alive." />
-<meta name="theme-color" content="#0a0a0b" />
-<meta property="og:title" content="Venkata Najeer — App Developer & UI Engineer" />
-<meta property="og:description" content="Crafting expressive Flutter apps, reusable UI packages, and interfaces that feel alive." />
-<meta property="og:image" content="/banner.png" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Venkata Najeer · App Developer</title>
+  <meta name="description" content="Venkata Najeer Kopparapu, an app developer in Hyderabad building Android and Flutter apps, open-source packages and tools.">
+  <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Venkata Najeer · App Developer">
+  <meta property="og:description" content="Android and Flutter apps, open-source packages and tools.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
-</body>
+<main>
 
+  <header>
+    <h1 class="name">Venkata <em>Najeer</em></h1>
+    <p class="role">App developer · Hyderabad, India</p>
+    <p class="lead">
+      I build Android and Flutter apps, and care a lot about motion, type and
+      the small details that make software feel calm to use. On the side I
+      publish open-source packages and tinker with Linux tooling.
+    </p>
+    <ul class="links">
+      <li><a href="mailto:kvenkatanajeer@gmail.com">Email</a></li>
+      <li><a href="https://github.com/Najeer-k11">GitHub</a></li>
+      <li><a href="https://pub.dev/publishers/venx.site/packages">pub.dev</a></li>
+    </ul>
+  </header>
+
+
+  <section>
+    <h2>Apps</h2>
+    <ul class="list">
+      <li><a href="https://github.com/Najeer-k11/expressive-calendar">
+        <span class="title">Expressive Calendar<span class="arrow">↗</span></span>
+        <span class="tag">Kotlin · Compose</span>
+        <span class="desc">A Material 3 Expressive calendar for Android: morphing shapes, frosted glass and home-screen widgets, on top of the calendars already on your phone.</span>
+      </a></li>
+      <li><a href="https://github.com/Najeer-k11/zuno-browser">
+        <span class="title">Zuno<span class="arrow">↗</span></span>
+        <span class="tag">Kotlin · GeckoView</span>
+        <span class="desc">An Android browser on Mozilla's Gecko engine with built-in ad blocking, workspaces and a floating glass dock.</span>
+      </a></li>
+      <li><a href="https://github.com/Najeer-k11/Messages-FlutterApp">
+        <span class="title">Messages<span class="arrow">↗</span></span>
+        <span class="tag">Flutter · Kotlin</span>
+        <span class="desc">A private SMS app that sorts your inbox, surfaces one-time codes and tracks bank transactions, all on-device.</span>
+      </a></li>
+      <li><a href="https://github.com/Najeer-k11/frameflow-releases">
+        <span class="title">FrameFlow<span class="arrow">↗</span></span>
+        <span class="tag">Flutter · ExoPlayer</span>
+        <span class="desc">A local media player for Android that streams HLS and DASH and downloads torrents, with native Media3 playback.</span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Open source</h2>
+    <ul class="list">
+      <li><a href="https://pub.dev/packages/quadrant_server">
+        <span class="title">quadrant_server<span class="arrow">↗</span></span>
+        <span class="tag">Dart</span>
+        <span class="desc">A batteries-included HTTP server framework on dart:io with no runtime dependencies. About 3× the throughput of shelf.</span>
+      </a></li>
+      <li><a href="https://pub.dev/packages/material_expressive">
+        <span class="title">material_expressive<span class="arrow">↗</span></span>
+        <span class="tag">Flutter</span>
+        <span class="desc">A Material 3 Expressive design system for Flutter: tokens, spring physics and 35 morphable shapes.</span>
+      </a></li>
+      <li><a href="https://github.com/Najeer-k11/forma">
+        <span class="title">Forma<span class="arrow">↗</span></span>
+        <span class="tag">Rust</span>
+        <span class="desc">A 1.7 MB headless 3D modeling engine for AI agents, with a CLI, WASM build and MCP server.</span>
+      </a></li>
+      <li><a href="https://github.com/Najeer-k11/hypr-rice">
+        <span class="title">hypr-rice<span class="arrow">↗</span></span>
+        <span class="tag">Rust · GTK4</span>
+        <span class="desc">A wallpaper-reactive Hyprland desktop for Arch Linux, with its own settings app and file manager.</span>
+      </a></li>
+      <li><a href="https://pub.dev/publishers/venx.site/packages">
+        <span class="title">Smaller packages<span class="arrow">↗</span></span>
+        <span class="tag">Flutter</span>
+        <span class="desc">flutter_device_guard, spacing_gen, flutter_image_grids and accordion_mnml.</span>
+      </a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© 2026 Venkata Najeer Kopparapu</span>
+    <a class="inline" href="mailto:kvenkatanajeer@gmail.com">kvenkatanajeer@gmail.com</a>
+  </footer>
+
+</main>
+</body>
 </html>
