@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal site of Venkata Najeer Kopparapu, served by GitHub Pages.
+Personal site of Venkata Najeer Kopparapu at https://softpixel.in, served by GitHub Pages.
 
 Plain HTML and CSS: no build step. Edit `index.html` / `style.css` and push to `main`.
 
