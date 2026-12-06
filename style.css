@@ -241,3 +241,47 @@ footer {
     display: none;
   }
 }
+
+/* services rows use headings and paragraphs */
+
+.list h3.title {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.list p.desc {
+  margin: 0;
+}
+
+/* call to action */
+
+.links .cta {
+  border-color: var(--fg);
+  font-weight: 500;
+}
+
+.contact .big {
+  font: 400 clamp(2rem, 6vw, 2.75rem) / 1.1 var(--serif);
+  margin: 0 0 16px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--fg);
+  color: var(--bg);
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.button:hover {
+  opacity: 0.85;
+}
+
+/* keep the entrance animation going for the extra sections */
+
+@media (prefers-reduced-motion: no-preference) {
+  main > *:nth-child(n + 7) { animation-delay: 0.36s; }
+}
