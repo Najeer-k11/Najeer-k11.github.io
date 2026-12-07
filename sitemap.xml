@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://softpixel.in/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/og.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://softpixel.in/privacy-policy/</loc>
@@ -11,9 +15,39 @@
   <url>
     <loc>https://softpixel.in/work/expressive-calendar/</loc>
     <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/expressive-calendar/og.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/expressive-calendar/month.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/expressive-calendar/week.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/expressive-calendar/day.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/expressive-calendar/agenda.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/expressive-calendar/editor.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/expressive-calendar/settings.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/expressive-calendar/widgets.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/expressive-calendar/month-dark.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://softpixel.in/work/quadrant-server/</loc>
     <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/quadrant-server/og.jpg</image:loc>
+    </image:image>
   </url>
 </urlset>

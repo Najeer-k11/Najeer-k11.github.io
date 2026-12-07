@@ -10,10 +10,11 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>quadrant_server · Case study · softpixel</title>
+  <title>quadrant_server: Fast HTTP Server Framework for Dart · softpixel</title>
   <meta name="description" content="How softpixel built quadrant_server, an open-source HTTP server framework for Dart with no runtime dependencies that serves about 3 times the requests of shelf.">
   <link rel="canonical" href="https://softpixel.in/work/quadrant-server/">
   <meta name="author" content="softpixel">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
 
@@ -27,17 +28,58 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="quadrant_server: a fast, batteries-included HTTP server for Dart">
   <meta property="og:locale" content="en_IN">
+  <meta property="article:published_time" content="2026-12-07T12:56:24+05:30">
+  <meta property="article:modified_time" content="2026-12-07T13:30:00+05:30">
+  <meta property="article:author" content="https://softpixel.in/">
+  <meta property="article:section" content="Case study">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/assets/favicon-96x96.png" type="image/png" sizes="96x96">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-96x96.png?v=2" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://softpixel.in/#service",
+        "name": "softpixel",
+        "url": "https://softpixel.in/",
+        "email": "hello@softpixel.in",
+        "logo": "https://softpixel.in/assets/apple-touch-icon.png",
+        "image": "https://softpixel.in/assets/og.png",
+        "address": { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressRegion": "Telangana", "addressCountry": "IN" },
+        "sameAs": ["https://github.com/softpixel-in", "https://pub.dev/publishers/softpixel.in/packages"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://softpixel.in/#website",
+        "url": "https://softpixel.in/",
+        "name": "softpixel",
+        "publisher": { "@id": "https://softpixel.in/#service" },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://softpixel.in/work/quadrant-server/#article",
+        "headline": "quadrant_server: building a fast, batteries-included HTTP server for Dart",
+        "description": "How softpixel built quadrant_server, an open-source HTTP server framework for Dart with no runtime dependencies that serves about 3 times the requests of shelf.",
+        "url": "https://softpixel.in/work/quadrant-server/",
+        "mainEntityOfPage": "https://softpixel.in/work/quadrant-server/",
+        "image": "https://softpixel.in/assets/work/quadrant-server/og.jpg",
+        "datePublished": "2026-12-07T12:56:24+05:30",
+        "dateModified": "2026-12-07T13:30:00+05:30",
+        "inLanguage": "en-IN",
+        "articleSection": "Case study",
+        "keywords": ["Dart", "HTTP server", "Dart backend framework", "shelf alternative", "open source"],
+        "author": { "@id": "https://softpixel.in/#service" },
+        "publisher": { "@id": "https://softpixel.in/#service" },
+        "isPartOf": { "@id": "https://softpixel.in/#website" },
+        "about": { "@id": "https://softpixel.in/work/quadrant-server/#code" }
+      },
       {
         "@type": "SoftwareSourceCode",
         "@id": "https://softpixel.in/work/quadrant-server/#code",
@@ -209,6 +251,17 @@ await app.listen(port: 3000);</code></pre>
       <a class="inline" href="https://github.com/softpixel-in/quadrant-benchmark">its own project</a>,
       so anyone can rerun the numbers on their own hardware.
     </p>
+  </section>
+
+  <section>
+    <h2>More case studies</h2>
+    <ul class="list">
+      <li><a href="/work/expressive-calendar/">
+        <span class="title">Expressive Calendar<span class="arrow">→</span></span>
+        <span class="tag">Android · Kotlin</span>
+        <span class="desc">A Material 3 Expressive calendar for Android: morphing shapes, frosted glass and home-screen widgets, on top of the calendars already on your phone.</span>
+      </a></li>
+    </ul>
   </section>
 
   <section class="contact">
