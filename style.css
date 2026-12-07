@@ -462,6 +462,15 @@ html {
   background: var(--card);
 }
 
+/* landscape shots: terminal windows, a video player */
+.gallery figure.wide {
+  width: clamp(300px, 84vw, 560px);
+}
+
+.gallery figure.wide img {
+  border-radius: 14px;
+}
+
 .gallery figcaption {
   margin-top: 10px;
   color: var(--muted);

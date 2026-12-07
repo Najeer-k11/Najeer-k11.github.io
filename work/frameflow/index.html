@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-8BWQ413XHK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FrameFlow: Android Media Player with Torrents · softpixel</title>
+  <meta name="description" content="How softpixel built FrameFlow, an Android media player on Media3 ExoPlayer with FFmpeg audio, virtual surround for headphones, fast seeking and background torrents.">
+  <link rel="canonical" href="https://softpixel.in/work/frameflow/">
+  <meta name="author" content="softpixel">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="softpixel">
+  <meta property="og:url" content="https://softpixel.in/work/frameflow/">
+  <meta property="og:title" content="FrameFlow · Case study">
+  <meta property="og:description" content="An Android media player on ExoPlayer with FFmpeg audio, virtual surround for headphones, fast seeking and background torrents.">
+  <meta property="og:image" content="https://softpixel.in/assets/work/frameflow/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="FrameFlow: a local media player with torrents">
+  <meta property="og:locale" content="en_IN">
+  <meta property="article:published_time" content="2026-12-07T15:30:00+05:30">
+  <meta property="article:modified_time" content="2026-12-07T15:30:00+05:30">
+  <meta property="article:author" content="https://softpixel.in/">
+  <meta property="article:section" content="Case study">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-96x96.png?v=2" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://softpixel.in/#service",
+        "name": "softpixel",
+        "url": "https://softpixel.in/",
+        "email": "hello@softpixel.in",
+        "logo": "https://softpixel.in/assets/apple-touch-icon.png",
+        "image": "https://softpixel.in/assets/og.png",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hyderabad",
+          "addressRegion": "Telangana",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/softpixel-in",
+          "https://pub.dev/publishers/softpixel.in/packages"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://softpixel.in/#website",
+        "url": "https://softpixel.in/",
+        "name": "softpixel",
+        "publisher": {
+          "@id": "https://softpixel.in/#service"
+        },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://softpixel.in/work/frameflow/#article",
+        "headline": "FrameFlow: building an Android media player that plays almost anything",
+        "description": "How softpixel built FrameFlow, an Android media player on Media3 ExoPlayer with FFmpeg audio, virtual surround for headphones, fast seeking and background torrents.",
+        "url": "https://softpixel.in/work/frameflow/",
+        "mainEntityOfPage": "https://softpixel.in/work/frameflow/",
+        "image": "https://softpixel.in/assets/work/frameflow/og.jpg",
+        "datePublished": "2026-12-07T15:30:00+05:30",
+        "dateModified": "2026-12-07T15:30:00+05:30",
+        "inLanguage": "en-IN",
+        "articleSection": "Case study",
+        "keywords": [
+          "Android media player",
+          "ExoPlayer",
+          "Media3",
+          "Flutter",
+          "Kotlin",
+          "FFmpeg",
+          "virtual surround",
+          "libtorrent"
+        ],
+        "author": {
+          "@id": "https://softpixel.in/#service"
+        },
+        "publisher": {
+          "@id": "https://softpixel.in/#service"
+        },
+        "isPartOf": {
+          "@id": "https://softpixel.in/#website"
+        },
+        "about": {
+          "@id": "https://softpixel.in/work/frameflow/#app"
+        }
+      },
+      {
+        "@type": "MobileApplication",
+        "name": "FrameFlow",
+        "description": "A media player for Android with FFmpeg audio decoding, virtual surround for headphones, HLS and DASH streams and background torrent downloads.",
+        "operatingSystem": "Android 7.0 or later",
+        "applicationCategory": "MultimediaApplication",
+        "url": "https://softpixel.in/work/frameflow/",
+        "downloadUrl": "https://github.com/softpixel-in/frameflow-releases/releases/latest",
+        "image": "https://softpixel.in/assets/work/frameflow/og.jpg",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "@id": "https://softpixel.in/work/frameflow/#app",
+        "author": {
+          "@id": "https://softpixel.in/#service"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "softpixel",
+            "item": "https://softpixel.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "FrameFlow",
+            "item": "https://softpixel.in/work/frameflow/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="/fx.js"></script>
+  <script>
+    // Apply a saved theme before first paint.
+    try { var t = localStorage.getItem('sp-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script src="/theme.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<button class="theme-toggle" type="button" aria-label="Switch theme" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
+<main class="case">
+
+  <header>
+    <a class="back" href="/">← softpixel</a>
+    <img class="app-icon" src="/assets/work/frameflow/icon.webp" width="80" height="80" alt="">
+    <p class="kicker">Case study</p>
+    <h1>FrameFlow</h1>
+    <p class="lead">
+      A media player for Android that plays the files people actually have: movie MKVs with surround audio, direct streams and torrents, with seeking that doesn't freeze and cinema sound in headphones.
+    </p>
+    <dl class="facts">
+      <div><dt>Platform</dt><dd>Android 7.0+</dd></div>
+      <div><dt>Stack</dt><dd>Flutter · Kotlin · Media3</dd></div>
+      <div><dt>Role</dt><dd>Design &amp; build</dd></div>
+      <div><dt>Price</dt><dd>Free, no ads</dd></div>
+    </dl>
+    <ul class="links">
+      <li><a class="cta" href="https://github.com/softpixel-in/frameflow-releases/releases/latest">Download the APK →</a></li>
+      <li><a href="https://github.com/softpixel-in/frameflow-releases">Releases on GitHub</a></li>
+    </ul>
+  </header>
+
+  <div class="gallery" tabindex="0" role="region" aria-label="Screenshots">
+    <figure><img src="/assets/work/frameflow/library.webp" width="540" height="1212" alt="Library with Continue Watching and watch-time stats"><figcaption>Library</figcaption></figure>
+    <figure class="wide"><img src="/assets/work/frameflow/player.webp" width="1212" height="540" alt="The player in landscape with seek, audio and picture-in-picture controls" loading="lazy"><figcaption>Player</figcaption></figure>
+    <figure><img src="/assets/work/frameflow/torrent-detail.webp" width="540" height="1212" alt="A finished torrent with its piece map and files" loading="lazy"><figcaption>Torrents</figcaption></figure>
+    <figure><img src="/assets/work/frameflow/settings.webp" width="540" height="1212" alt="Settings with accent colours and matching app icons" loading="lazy"><figcaption>Settings</figcaption></figure>
+  </div>
+
+  <section>
+    <h2>The idea</h2>
+    <p class="body">
+      Most Android players either wrap a plugin that hides the decoder from you, or give up on the DTS and TrueHD tracks inside real movie files. Seeking through a long, high-bitrate video often freezes. We wanted one player for local files, direct links and torrents that handles all of it, and tells you why when something can't work.
+    </p>
+    <ul class="list">
+      <li><div><h3 class="title">Play what's on the phone</h3><p class="desc">Hardware decoders first, software as a fallback, and FFmpeg for the audio formats phones don't ship with.</p></div></li>
+      <li><div><h3 class="title">Seek without waiting</h3><p class="desc">Scrubbing jumps between keyframes and shows real frames as you drag. Exact seeking is a setting, not a penalty.</p></div></li>
+      <li><div><h3 class="title">Sound like a cinema in headphones</h3><p class="desc">5.1 and 7.1 tracks become virtual speakers around you, with dialogue kept clear.</p></div></li>
+      <li><div><h3 class="title">Downloads in the same app</h3><p class="desc">Torrents download in the background, and videos can play while they're still arriving.</p></div></li>
+    </ul>
+  </section>
+  <ul class="stats">
+    <li><span class="stat">~10×</span><span class="stat-label">faster seeks while scrubbing long-GOP video</span></li>
+    <li><span class="stat">0</span><span class="stat-label">bytes of video passed through Dart</span></li>
+    <li><span class="stat">7.1</span><span class="stat-label">channels rendered as virtual speakers</span></li>
+    <li><span class="stat">3</span><span class="stat-label">APKs, one per CPU type</span></li>
+  </ul>
+  <section>
+    <h2>Media3, wired in directly</h2>
+    <p class="body">
+      FrameFlow doesn't use a Flutter video plugin. The popular one also runs on ExoPlayer, but it hides seek parameters, scrubbing mode, track selection, sideloaded subtitles, decoder details and HTTP errors, and those are exactly what a serious player needs. So the player lives in Kotlin and draws into a Flutter texture. Dart only sees state, position ticks, tracks, subtitle cues and diagnostics.
+    </p>
+    <ul class="list">
+      <li><div><h3 class="title">Seeking, measured</h3><span class="tag">Keyframes</span><p class="desc">Seek cost comes from keyframe spacing, not file size. On a video with a 20-second keyframe interval, an exact seek took 1.9 s and a keyframe seek 195 ms, so scrubbing uses keyframes and only the final position is exact.</p></div></li>
+      <li><div><h3 class="title">Problems explained, not hidden</h3><span class="tag">Diagnostics</span><p class="desc">Files with no seek index and servers that ignore byte ranges are detected up front. An optional overlay shows the decoder, time to first frame, seek latency and dropped frames.</p></div></li>
+      <li><div><h3 class="title">Damaged files keep playing</h3><span class="tag">Recovery</span><p class="desc">Media3's MKV parser can't resync after some corruption, so FrameFlow stops loading just before the damage and skips past it, a little further each time.</p></div></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Cinema audio</h2>
+    <p class="body">
+      Cinema audio is an audio processor inside the player, so it works on every track, including the ones FFmpeg decodes. With headphones it places each channel as a speaker around a modelled head, with the delay and shading each ear would hear, plus a short, quiet room.
+    </p>
+    <ul class="list">
+      <li><div><h3 class="title">Dialogue first</h3><span class="tag">Mixing</span><p class="desc">Routing the centre channel through the head model made dialogue 4–11 dB quieter than plain stereo while the music got louder. Now voices go to both ears at full level.</p></div></li>
+      <li><div><h3 class="title">Fair comparisons</h3><span class="tag">Loudness</span><p class="desc">The effect stays within about 1 dB of the normal mix, so switching it on doesn't win just by being louder.</p></div></li>
+      <li><div><h3 class="title">Only where it helps</h3><span class="tag">Routing</span><p class="desc">On the phone speaker it fades out in 80 ms and stereo passes through untouched.</p></div></li>
+    </ul>
+    <p class="note">
+      It's virtual surround from a generic head model, not Dolby Atmos, and the app says so.
+    </p>
+  </section>
+  <section>
+    <h2>Torrents</h2>
+    <p class="body">
+      Torrents run on libtorrent 2.0 through JNI, in a foreground service that keeps going when you leave the app. A small HTTP server on the phone hands the player only the pieces libtorrent has verified, and asks for the pieces you're watching first, so playback leads the download.
+    </p>
+    <ul class="list">
+      <li><div><h3 class="title">Survives anything</h3><span class="tag">Resume data</span><p class="desc">Progress is saved every few seconds and on every change, so a killed app or a reboot loses seconds, not the download.</p></div></li>
+      <li><div><h3 class="title">Chosen for real phones</h3><span class="tag">Disk I/O</span><p class="desc">Memory-mapped I/O was faster on the emulator, but on a phone's shared storage it could crash the app mid-download, so FrameFlow uses plain file I/O.</p></div></li>
+      <li><div><h3 class="title">Full control</h3><span class="tag">Settings</span><p class="desc">Per-file selection, sequential download, speed and seeding limits, trackers, peers and a live piece map.</p></div></li>
+    </ul>
+    <p class="note">
+      FrameFlow doesn't host, index or link to any content. It's for your own files and for downloads you have the right to make.
+    </p>
+  </section>
+  <section>
+    <h2>Shipping</h2>
+    <p class="body">
+      Each release is split into one APK per CPU type and published on GitHub Releases. FrameFlow checks the releases repository on launch and installs updates from inside the app. Dart tests cover the player logic, and JVM tests check the audio maths: ear delays, a centred voice and no clicks when switching.
+    </p>
+  </section>
+
+  <section>
+    <h2>More case studies</h2>
+    <ul class="list">
+      <li><a href="/work/expressive-calendar/">
+        <span class="title">Expressive Calendar<span class="arrow">→</span></span>
+        <span class="tag">Android · Kotlin</span>
+        <span class="desc">A Material 3 Expressive calendar for Android: morphing shapes, frosted glass and home-screen widgets, on top of the calendars already on your phone.</span>
+      </a></li>
+      <li><a href="/work/messages/">
+        <span class="title">Messages<span class="arrow">→</span></span>
+        <span class="tag">Flutter · Kotlin</span>
+        <span class="desc">A private SMS app for Android that surfaces one-time codes, tracks bank texts and flags scams, all on the phone.</span>
+      </a></li>
+      <li><a href="/work/quadrant-server/">
+        <span class="title">quadrant_server<span class="arrow">→</span></span>
+        <span class="tag">Dart · Open source</span>
+        <span class="desc">A batteries-included HTTP server framework on dart:io with no runtime dependencies. About 3× the throughput of shelf.</span>
+      </a></li>
+      <li><a href="/work/lynxdb/">
+        <span class="title">lynxDB<span class="arrow">→</span></span>
+        <span class="tag">C++ · Open source</span>
+        <span class="desc">A keyboard-driven terminal database explorer for MySQL, MariaDB and SQLite, with foreign-key jumps and an ER diagram.</span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>Work with us</h2>
+    <p class="big">Building something with video or audio?</p>
+    <p class="lead">
+      We build Android apps that go deep into the platform, from media playback to background services. Tell us what you're building.
+    </p>
+    <a class="button" href="mailto:hello@softpixel.in?subject=Project%20enquiry">hello@softpixel.in</a>
+  </section>
+
+  <footer>
+    <span>© 2026 softpixel</span>
+    <a class="inline" href="/">More work</a>
+  </footer>
+
+</main>
+</body>
+</html>

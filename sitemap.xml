@@ -44,10 +44,82 @@
     </image:image>
   </url>
   <url>
+    <loc>https://softpixel.in/work/messages/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/messages/og.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/messages/inbox-light.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/messages/conversation-light.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/messages/money-light.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/messages/compose-light.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/messages/search-light.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/messages/settings-light.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/messages/inbox-dark.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/messages/conversation-dark.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://softpixel.in/work/frameflow/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/frameflow/og.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/frameflow/library.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/frameflow/player.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/frameflow/torrent-detail.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/frameflow/settings.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://softpixel.in/work/quadrant-server/</loc>
     <lastmod>2026-12-07</lastmod>
     <image:image>
       <image:loc>https://softpixel.in/assets/work/quadrant-server/og.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://softpixel.in/work/lynxdb/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/lynxdb/og.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/lynxdb/orders.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/lynxdb/er.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/lynxdb/sql.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/lynxdb/filter.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://softpixel.in/assets/work/lynxdb/welcome.webp</image:loc>
     </image:image>
   </url>
 </urlset>

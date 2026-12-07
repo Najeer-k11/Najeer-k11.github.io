@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-8BWQ413XHK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lynxDB: Terminal Database Client for MySQL &amp; SQLite · softpixel</title>
+  <meta name="description" content="How softpixel built lynxDB, an open-source, keyboard-driven terminal database explorer for MySQL, MariaDB and SQLite, written in C++20 with ncurses.">
+  <link rel="canonical" href="https://softpixel.in/work/lynxdb/">
+  <meta name="author" content="softpixel">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="softpixel">
+  <meta property="og:url" content="https://softpixel.in/work/lynxdb/">
+  <meta property="og:title" content="lynxDB · Case study">
+  <meta property="og:description" content="A keyboard-driven terminal database explorer for MySQL, MariaDB and SQLite, with foreign-key jumps, an ER diagram and safe editing.">
+  <meta property="og:image" content="https://softpixel.in/assets/work/lynxdb/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="lynxDB: your databases, in the terminal">
+  <meta property="og:locale" content="en_IN">
+  <meta property="article:published_time" content="2026-12-07T15:30:00+05:30">
+  <meta property="article:modified_time" content="2026-12-07T15:30:00+05:30">
+  <meta property="article:author" content="https://softpixel.in/">
+  <meta property="article:section" content="Case study">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-96x96.png?v=2" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://softpixel.in/#service",
+        "name": "softpixel",
+        "url": "https://softpixel.in/",
+        "email": "hello@softpixel.in",
+        "logo": "https://softpixel.in/assets/apple-touch-icon.png",
+        "image": "https://softpixel.in/assets/og.png",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hyderabad",
+          "addressRegion": "Telangana",
+          "addressCountry": "IN"
+        },
+        "sameAs": [
+          "https://github.com/softpixel-in",
+          "https://pub.dev/publishers/softpixel.in/packages"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://softpixel.in/#website",
+        "url": "https://softpixel.in/",
+        "name": "softpixel",
+        "publisher": {
+          "@id": "https://softpixel.in/#service"
+        },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://softpixel.in/work/lynxdb/#article",
+        "headline": "lynxDB: building a keyboard-driven database explorer for the terminal",
+        "description": "How softpixel built lynxDB, an open-source, keyboard-driven terminal database explorer for MySQL, MariaDB and SQLite, written in C++20 with ncurses.",
+        "url": "https://softpixel.in/work/lynxdb/",
+        "mainEntityOfPage": "https://softpixel.in/work/lynxdb/",
+        "image": "https://softpixel.in/assets/work/lynxdb/og.jpg",
+        "datePublished": "2026-12-07T15:30:00+05:30",
+        "dateModified": "2026-12-07T15:30:00+05:30",
+        "inLanguage": "en-IN",
+        "articleSection": "Case study",
+        "keywords": [
+          "terminal database client",
+          "TUI",
+          "MySQL",
+          "MariaDB",
+          "SQLite",
+          "C++20",
+          "ncurses",
+          "DBeaver alternative"
+        ],
+        "author": {
+          "@id": "https://softpixel.in/#service"
+        },
+        "publisher": {
+          "@id": "https://softpixel.in/#service"
+        },
+        "isPartOf": {
+          "@id": "https://softpixel.in/#website"
+        },
+        "about": {
+          "@id": "https://softpixel.in/work/lynxdb/#code"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "lynxDB",
+        "description": "A keyboard-driven terminal database explorer for MySQL, MariaDB and SQLite, written in C++20 with ncurses.",
+        "programmingLanguage": "C++",
+        "runtimePlatform": "Linux",
+        "codeRepository": "https://github.com/softpixel-in/lynxDB",
+        "url": "https://github.com/softpixel-in/lynxDB",
+        "license": "https://opensource.org/license/mit",
+        "@id": "https://softpixel.in/work/lynxdb/#code",
+        "author": {
+          "@id": "https://softpixel.in/#service"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "softpixel",
+            "item": "https://softpixel.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "lynxDB",
+            "item": "https://softpixel.in/work/lynxdb/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="/fx.js"></script>
+  <script>
+    // Apply a saved theme before first paint.
+    try { var t = localStorage.getItem('sp-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script src="/theme.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<button class="theme-toggle" type="button" aria-label="Switch theme" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
+<main class="case">
+
+  <header>
+    <a class="back" href="/">← softpixel</a>
+    <p class="kicker case-first">Case study</p>
+    <h1>lynxDB</h1>
+    <p class="lead">
+      A database explorer for the Linux terminal. Browse MySQL, MariaDB and SQLite, follow foreign keys, see the schema as an ER diagram and edit rows safely, all from the keyboard.
+    </p>
+    <dl class="facts">
+      <div><dt>Runs on</dt><dd>Linux</dd></div>
+      <div><dt>Stack</dt><dd>C++20 · ncurses</dd></div>
+      <div><dt>Role</dt><dd>Design &amp; build</dd></div>
+      <div><dt>Licence</dt><dd>Open source, MIT</dd></div>
+    </dl>
+    <ul class="links">
+      <li><a class="cta" href="https://github.com/softpixel-in/lynxDB/releases/latest">Download for Linux →</a></li>
+      <li><a href="https://github.com/softpixel-in/lynxDB">Source on GitHub</a></li>
+    </ul>
+  </header>
+
+  <div class="gallery" tabindex="0" role="region" aria-label="Screenshots">
+    <figure class="wide"><img src="/assets/work/lynxdb/orders.webp" width="1120" height="716" alt="An orders table next to the database tree"><figcaption>Browse</figcaption></figure>
+    <figure class="wide"><img src="/assets/work/lynxdb/er.webp" width="1120" height="716" alt="ER diagram with primary keys, foreign keys and what they reference" loading="lazy"><figcaption>ER diagram</figcaption></figure>
+    <figure class="wide"><img src="/assets/work/lynxdb/sql.webp" width="1120" height="716" alt="Result of a JOIN query grouped by customer" loading="lazy"><figcaption>SQL</figcaption></figure>
+    <figure class="wide"><img src="/assets/work/lynxdb/filter.webp" width="1120" height="716" alt="Customers filtered to Hyderabad" loading="lazy"><figcaption>Filter</figcaption></figure>
+    <figure class="wide"><img src="/assets/work/lynxdb/welcome.webp" width="1120" height="716" alt="Welcome screen with saved connections" loading="lazy"><figcaption>Connections</figcaption></figure>
+  </div>
+
+  <section>
+    <h2>The idea</h2>
+    <p class="body">
+      GUI database tools are heavy when all you want is a quick look, and they don't run on a server you've SSHed into. The <code>mysql</code> and <code>sqlite3</code> shells print tables you can't scroll or explore. We wanted the navigation of a GUI tool with the speed of the terminal.
+    </p>
+    <ul class="list">
+      <li><div><h3 class="title">Start instantly</h3><p class="desc">A native binary that opens in a blink and works in any terminal, locally or over SSH.</p></div></li>
+      <li><div><h3 class="title">Navigate like a GUI</h3><p class="desc">A tree of databases and tables, foreign-key jumps and an ER diagram, all by keyboard.</p></div></li>
+      <li><div><h3 class="title">Never change data by surprise</h3><p class="desc">Every edit, insert and delete shows its SQL and asks first, and needs a primary key so the right row changes.</p></div></li>
+      <li><div><h3 class="title">Get data out easily</h3><p class="desc">Export to CSV or JSON, or copy a cell or row to your clipboard, even over SSH.</p></div></li>
+    </ul>
+  </section>
+  <section>
+    <h2>How it's built</h2>
+    <p class="body">
+      lynxDB is C++20 on ncursesw. Each database engine sits behind one connection interface, so every view, from the table grid to the ER diagram, works the same way on MySQL, MariaDB and SQLite.
+    </p>
+    <ul class="list">
+      <li><div><h3 class="title">Two engines, one shape</h3><span class="tag">Drivers</span><p class="desc">MySQL and MariaDB connect through libmariadb, SQLite through sqlite3. SQLite describes its tables the same way MySQL does, which is what lets key detection, the ER diagram and safe editing work on both.</p></div></li>
+      <li><div><h3 class="title">Foreign keys you can follow</h3><span class="tag">Schema</span><p class="desc">Keys come from the database itself, <code>information_schema</code> on MySQL and <code>PRAGMA</code> on SQLite. Press <code>f</code> on a value to open the row it points to.</p></div></li>
+      <li><div><h3 class="title">Clipboard over SSH</h3><span class="tag">OSC 52</span><p class="desc">Copying uses the terminal's own clipboard escape, so it reaches your laptop's clipboard even when lynxDB runs on a remote server.</p></div></li>
+      <li><div><h3 class="title">Packages for every distro</h3><span class="tag">CPack</span><p class="desc">Each tagged release builds .deb, .rpm and .tar.gz packages in GitHub Actions, and a PKGBUILD covers Arch.</p></div></li>
+    </ul>
+  </section>
+  <section>
+    <h2>Why open source</h2>
+    <p class="body">
+      Developer tools earn trust by being readable. lynxDB is MIT licensed, so anyone can check exactly what it does with their credentials and data, build it themselves or send a fix.
+    </p>
+  </section>
+
+  <section>
+    <h2>More case studies</h2>
+    <ul class="list">
+      <li><a href="/work/expressive-calendar/">
+        <span class="title">Expressive Calendar<span class="arrow">→</span></span>
+        <span class="tag">Android · Kotlin</span>
+        <span class="desc">A Material 3 Expressive calendar for Android: morphing shapes, frosted glass and home-screen widgets, on top of the calendars already on your phone.</span>
+      </a></li>
+      <li><a href="/work/messages/">
+        <span class="title">Messages<span class="arrow">→</span></span>
+        <span class="tag">Flutter · Kotlin</span>
+        <span class="desc">A private SMS app for Android that surfaces one-time codes, tracks bank texts and flags scams, all on the phone.</span>
+      </a></li>
+      <li><a href="/work/frameflow/">
+        <span class="title">FrameFlow<span class="arrow">→</span></span>
+        <span class="tag">Flutter · Media3</span>
+        <span class="desc">An Android media player on ExoPlayer with FFmpeg audio, virtual surround for headphones and background torrents.</span>
+      </a></li>
+      <li><a href="/work/quadrant-server/">
+        <span class="title">quadrant_server<span class="arrow">→</span></span>
+        <span class="tag">Dart · Open source</span>
+        <span class="desc">A batteries-included HTTP server framework on dart:io with no runtime dependencies. About 3× the throughput of shelf.</span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>Work with us</h2>
+    <p class="big">Need tools your team will actually use?</p>
+    <p class="lead">
+      We build fast internal tools, dashboards and backends, from the terminal to the browser. Tell us what you're building.
+    </p>
+    <a class="button" href="mailto:hello@softpixel.in?subject=Project%20enquiry">hello@softpixel.in</a>
+  </section>
+
+  <footer>
+    <span>© 2026 softpixel</span>
+    <a class="inline" href="/">More work</a>
+  </footer>
+
+</main>
+</body>
+</html>
