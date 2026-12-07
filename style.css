@@ -563,3 +563,152 @@ html {
     transition: none;
   }
 }
+
+/* case study: stats, code, charts */
+
+.kicker.case-first {
+  margin-top: 48px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 56px 0 0;
+  padding: 24px 0 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.stat {
+  display: block;
+  font-size: clamp(1.75rem, 5vw, 2.4rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.stat small {
+  font-size: 0.5em;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+
+.stat-label {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.code {
+  margin: 0;
+  padding: 20px 22px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+  font: 400 0.85rem/1.6 ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  tab-size: 2;
+}
+
+.chart {
+  margin: 40px 0 0;
+}
+
+.chart figcaption {
+  margin-bottom: 16px;
+}
+
+.chart-title {
+  display: block;
+  font-weight: 500;
+}
+
+.chart-sub {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.bars {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bars li {
+  display: grid;
+  grid-template-columns: minmax(0, 15.5em) 1fr 4.5em;
+  gap: 12px;
+  align-items: center;
+  padding: 5px 0;
+  font-size: 0.875rem;
+}
+
+.bar-label {
+  color: var(--muted);
+}
+
+.bar-track {
+  display: block;
+  height: 14px;
+}
+
+.bar {
+  display: block;
+  width: var(--w);
+  min-width: 2px;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  background: var(--px3);
+  transform-origin: left;
+  transition: opacity 0.2s;
+}
+
+.bars li:hover .bar {
+  opacity: 0.75;
+}
+
+.bar-value {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.bars .hi .bar {
+  background: var(--px0);
+}
+
+.bars .hi .bar-label,
+.bars .hi .bar-value {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .bar {
+    animation: bar-grow 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: calc(var(--intro-delay, 0s) + 0.3s);
+  }
+}
+
+@keyframes bar-grow {
+  from { transform: scaleX(0); }
+}
+
+@media (max-width: 520px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 24px;
+  }
+  .bars li {
+    grid-template-columns: 1fr 4.5em;
+    row-gap: 4px;
+  }
+  .bar-label {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-8BWQ413XHK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>quadrant_server · Case study · softpixel</title>
+  <meta name="description" content="How softpixel built quadrant_server, an open-source HTTP server framework for Dart with no runtime dependencies that serves about 3 times the requests of shelf.">
+  <link rel="canonical" href="https://softpixel.in/work/quadrant-server/">
+  <meta name="author" content="softpixel">
+  <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="softpixel">
+  <meta property="og:url" content="https://softpixel.in/work/quadrant-server/">
+  <meta property="og:title" content="quadrant_server · Case study">
+  <meta property="og:description" content="A batteries-included HTTP server framework for Dart with its own HTTP engine, about 3× the throughput of shelf.">
+  <meta property="og:image" content="https://softpixel.in/assets/work/quadrant-server/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="quadrant_server: a fast, batteries-included HTTP server for Dart">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://softpixel.in/work/quadrant-server/#code",
+        "name": "quadrant_server",
+        "description": "A batteries-included HTTP server framework for Dart, built directly on dart:io with no runtime dependencies.",
+        "programmingLanguage": "Dart",
+        "codeRepository": "https://github.com/softpixel-in/quadrant_server",
+        "url": "https://pub.dev/packages/quadrant_server",
+        "license": "https://opensource.org/license/mit",
+        "author": { "@id": "https://softpixel.in/#service" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "softpixel", "item": "https://softpixel.in/" },
+          { "@type": "ListItem", "position": 2, "name": "quadrant_server", "item": "https://softpixel.in/work/quadrant-server/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="/fx.js"></script>
+  <script>
+    // Apply a saved theme before first paint.
+    try { var t = localStorage.getItem('sp-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script src="/theme.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<button class="theme-toggle" type="button" aria-label="Switch theme" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
+<main class="case">
+
+  <header>
+    <a class="back" href="/">← softpixel</a>
+    <p class="kicker case-first">Case study</p>
+    <h1>quadrant_server</h1>
+    <p class="lead">
+      A batteries-included HTTP server framework for Dart, built directly on
+      dart:io with no runtime dependencies, and with its own HTTP engine that
+      serves about three times the requests of shelf.
+    </p>
+    <dl class="facts">
+      <div><dt>Language</dt><dd>Dart 3</dd></div>
+      <div><dt>Runs on</dt><dd>Linux · macOS · Windows</dd></div>
+      <div><dt>Role</dt><dd>Design &amp; build</dd></div>
+      <div><dt>Licence</dt><dd>Open source, MIT</dd></div>
+    </dl>
+    <ul class="links">
+      <li><a class="cta" href="https://pub.dev/packages/quadrant_server">View on pub.dev →</a></li>
+      <li><a href="https://github.com/softpixel-in/quadrant_server">Source on GitHub</a></li>
+    </ul>
+  </header>
+
+  <ul class="stats">
+    <li><span class="stat">3×</span><span class="stat-label">the requests per second of shelf</span></li>
+    <li><span class="stat">0</span><span class="stat-label">runtime dependencies</span></li>
+    <li><span class="stat">15</span><span class="stat-label">middlewares built in</span></li>
+    <li><span class="stat">160<small>/160</small></span><span class="stat-label">pub.dev points</span></li>
+  </ul>
+
+  <section>
+    <h2>The idea</h2>
+    <p class="body">
+      Flutter made Dart a great language for apps, but on the server you mostly
+      get building blocks. With shelf you assemble CORS, auth, rate limits,
+      validation and WebSockets from separate packages yourself. We wanted the
+      Express or Fastify experience in Dart, so a Flutter team can write its
+      backend in the same language, without a pile of dependencies to keep
+      up to date.
+    </p>
+    <pre class="code"><code>final app = QuadrantServer(
+  middlewares: [helmet(), logger(), bodyParser()],
+  routes: [
+    Route.get(path: '/users/:id', handler: getUser),
+    Route.post(path: '/users', handler: createUser,
+        middlewares: [validate(userSchema)]),
+  ],
+);
+
+await app.listen(port: 3000);</code></pre>
+    <p class="note">Routes, middleware and options are declared up front, so you can read how a server behaves in one place.</p>
+  </section>
+
+  <section>
+    <h2>What's included</h2>
+    <ul class="list">
+      <li><div><h3 class="title">Routing</h3><span class="tag">Built in</span><p class="desc">Path params, wildcards, route groups, and automatic 404, 405 and HEAD.</p></div></li>
+      <li><div><h3 class="title">15 middlewares</h3><span class="tag">Security</span><p class="desc">Security headers, CORS, bearer auth, rate limiting, IP filters, body and upload parsing, compression, ETags and timeouts.</p></div></li>
+      <li><div><h3 class="title">Real-time</h3><span class="tag">WebSockets · SSE</span><p class="desc">WebSockets with rooms and heartbeats, and Server-Sent Events that work with the browser's EventSource.</p></div></li>
+      <li><div><h3 class="title">Validation</h3><span class="tag">Schemas</span><p class="desc">Nested objects, typed values and field-level errors, which also show up in the generated API docs.</p></div></li>
+      <li><div><h3 class="title">Every CPU core</h3><span class="tag">Cluster</span><p class="desc">One server per isolate on a single port, with rate limits and broadcasts shared between them, and dead isolates restarted.</p></div></li>
+      <li><div><h3 class="title">Production</h3><span class="tag">Operations</span><p class="desc">TLS, graceful shutdown, a health check, Swagger UI generated from your routes, and a deployment guide for a VPS.</p></div></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Making it fast</h2>
+    <p class="body">
+      dart:io's HttpServer allocates a lot for every request. In 2.7 we added
+      an optional engine: our own HTTP/1.1 implementation, still pure Dart, on
+      raw sockets. It does the same work with far fewer allocations, so the same
+      app serves about twice the requests per second, with no native code and
+      still no dependencies. Every middleware, WebSockets, SSE, TLS and the
+      cluster work on it unchanged.
+    </p>
+    <p class="body">
+      In 2.7.2 we went after the rest: response headers encoded once and reused,
+      responses written to the socket without a copy, a single clock read per
+      request, and a router that finds static routes with one lookup. That added
+      up to 14% more throughput through a full middleware stack.
+    </p>
+    <figure class="chart" aria-labelledby="c1-t">
+      <figcaption><span class="chart-title" id="c1-t">Against Dart frameworks · requests per second</span><span class="chart-sub">Plain text, 1 CPU, 64 keep-alive connections, i7-13620H laptop, quadrant_server 2.7.2. Fastify as a reference point.</span></figcaption>
+      <ol class="bars">
+      <li><span class="bar-label">Fastify 5.12 (Node.js)</span><span class="bar-track"><span class="bar" style="--w:100.0%" title="Fastify 5.12 (Node.js): 167,305 req/s"></span></span><span class="bar-value">167,305</span></li>
+      <li class="hi"><span class="bar-label">quadrant_server, own engine</span><span class="bar-track"><span class="bar" style="--w:81.7%" title="quadrant_server, own engine: 136,704 req/s"></span></span><span class="bar-value">136,704</span></li>
+      <li><span class="bar-label">quadrant_server, dart:io</span><span class="bar-track"><span class="bar" style="--w:38.6%" title="quadrant_server, dart:io: 64,510 req/s"></span></span><span class="bar-value">64,510</span></li>
+      <li><span class="bar-label">shelf 1.4</span><span class="bar-track"><span class="bar" style="--w:27.0%" title="shelf 1.4: 45,142 req/s"></span></span><span class="bar-value">45,142</span></li>
+      <li><span class="bar-label">Dart Frog 1.2</span><span class="bar-track"><span class="bar" style="--w:21.8%" title="Dart Frog 1.2: 36,450 req/s"></span></span><span class="bar-value">36,450</span></li>
+      </ol>
+    </figure>
+    <p class="note">
+      Fastify stays ahead because of the runtime, not the framework. A Dart
+      server that only writes a fixed reply to raw sockets, with no HTTP
+      parsing at all, reached 155,950 requests per second on the same CPU;
+      quadrant_server gets 88% of that.
+    </p>
+    <figure class="chart" aria-labelledby="c2-t">
+      <figcaption><span class="chart-title" id="c2-t">Across languages · score in requests per second</span><span class="chart-sub">Geometric mean over 6 scenarios and 5 connection counts, 2 CPUs each, GitHub Actions runner, quadrant_server 2.7.1. A separate benchmark from the one above.</span></figcaption>
+      <ol class="bars">
+      <li><span class="bar-label">Axum 0.8 (Rust)</span><span class="bar-track"><span class="bar" style="--w:100.0%" title="Axum 0.8 (Rust): 191,767 req/s"></span></span><span class="bar-value">191,767</span></li>
+      <li><span class="bar-label">Rocket 0.5 (Rust)</span><span class="bar-track"><span class="bar" style="--w:68.6%" title="Rocket 0.5 (Rust): 131,620 req/s"></span></span><span class="bar-value">131,620</span></li>
+      <li><span class="bar-label">Fastify 5.12 (Node.js)</span><span class="bar-track"><span class="bar" style="--w:62.1%" title="Fastify 5.12 (Node.js): 119,132 req/s"></span></span><span class="bar-value">119,132</span></li>
+      <li><span class="bar-label">Gin 1.12 (Go)</span><span class="bar-track"><span class="bar" style="--w:49.6%" title="Gin 1.12 (Go): 95,146 req/s"></span></span><span class="bar-value">95,146</span></li>
+      <li class="hi"><span class="bar-label">quadrant_server, own engine</span><span class="bar-track"><span class="bar" style="--w:43.0%" title="quadrant_server, own engine: 82,468 req/s"></span></span><span class="bar-value">82,468</span></li>
+      <li><span class="bar-label">quadrant_server, dart:io</span><span class="bar-track"><span class="bar" style="--w:26.3%" title="quadrant_server, dart:io: 50,427 req/s"></span></span><span class="bar-value">50,427</span></li>
+      <li><span class="bar-label">FastAPI 0.165 (Python)</span><span class="bar-track"><span class="bar" style="--w:9.7%" title="FastAPI 0.165 (Python): 18,528 req/s"></span></span><span class="bar-value">18,528</span></li>
+      <li><span class="bar-label">Laravel 13 (PHP)</span><span class="bar-track"><span class="bar" style="--w:1.3%" title="Laravel 13 (PHP): 2,442 req/s"></span></span><span class="bar-value">2,442</span></li>
+      </ol>
+    </figure>
+    <p class="note">
+      quadrant_server sits behind Rust, Fastify and Gin, but with lower P99
+      latency than Gin at 100 connections, and well ahead of FastAPI and
+      Laravel. Hello-world tests like these measure framework overhead; a real
+      app is usually limited by its own work.
+    </p>
+  </section>
+
+  <section>
+    <h2>Built to be trusted</h2>
+    <ul class="list">
+      <li><div><h3 class="title">Strict about HTTP</h3><span class="tag">Security</span><p class="desc">Requests that proxies might read differently, such as conflicting lengths or folded headers, are refused. Slow clients and oversized headers hit limits instead of tying up the server.</p></div></li>
+      <li><div><h3 class="title">Tested under hostile traffic</h3><span class="tag">Soak test</span><p class="desc">A soak test runs the server for minutes under pipelined requests, uploads, WebSockets, slow clients, abrupt disconnects and garbage, and checks every answer, the memory, and that no connection is left open.</p></div></li>
+      <li><div><h3 class="title">Honest documentation</h3><span class="tag">Docs</span><p class="desc">The README lists what doesn't work yet, explains every limit, and the benchmarks state their hardware and method. When 2.7.0 shipped the wrong code, it was retracted the same day and said so in the changelog.</p></div></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Why open source</h2>
+    <p class="body">
+      Most of what we make is open source. A server framework is something
+      people trust with their data, so they should be able to read every line
+      of it. The benchmarks are open too: the load generator lives in the repo,
+      and the cross-language suite is
+      <a class="inline" href="https://github.com/softpixel-in/quadrant-benchmark">its own project</a>,
+      so anyone can rerun the numbers on their own hardware.
+    </p>
+  </section>
+
+  <section class="contact">
+    <h2>Work with us</h2>
+    <p class="big">Need a fast, dependable backend?</p>
+    <p class="lead">
+      We build APIs, real-time features and the servers behind mobile apps.
+      Tell us what you're building.
+    </p>
+    <a class="button" href="mailto:hello@softpixel.in?subject=Project%20enquiry">hello@softpixel.in</a>
+  </section>
+
+  <footer>
+    <span>© 2026 softpixel</span>
+    <a class="inline" href="/">More work</a>
+  </footer>
+
+</main>
+</body>
+</html>
