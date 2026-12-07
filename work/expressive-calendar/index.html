@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-8BWQ413XHK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expressive Calendar · Case study · softpixel</title>
+  <meta name="description" content="How softpixel designed and built Expressive Calendar, an open-source Material 3 Expressive calendar for Android, on top of Rayane Bouafia's open-source design system.">
+  <link rel="canonical" href="https://softpixel.in/work/expressive-calendar/">
+  <meta name="author" content="softpixel">
+  <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="softpixel">
+  <meta property="og:url" content="https://softpixel.in/work/expressive-calendar/">
+  <meta property="og:title" content="Expressive Calendar · Case study">
+  <meta property="og:description" content="An open-source Material 3 Expressive calendar for Android, built on the calendars already on your phone.">
+  <meta property="og:image" content="https://softpixel.in/assets/work/expressive-calendar/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Expressive Calendar: Material 3 Expressive, for your own calendars">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://softpixel.in/work/expressive-calendar/#app",
+        "name": "Expressive Calendar",
+        "description": "A calendar for Android built with Material 3 Expressive, using the calendars already on your phone.",
+        "operatingSystem": "Android 8.0 or later",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://play.google.com/store/apps/details?id=com.ndev.expressive.calendar",
+        "image": "https://softpixel.in/assets/work/expressive-calendar/og.jpg",
+        "license": "https://opensource.org/license/mit",
+        "codeRepository": "https://github.com/softpixel-in/expressive-calendar",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "author": { "@id": "https://softpixel.in/#service" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "softpixel", "item": "https://softpixel.in/" },
+          { "@type": "ListItem", "position": 2, "name": "Expressive Calendar", "item": "https://softpixel.in/work/expressive-calendar/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="/fx.js"></script>
+  <script>
+    // Apply a saved theme before first paint.
+    try { var t = localStorage.getItem('sp-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script src="/theme.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<button class="theme-toggle" type="button" aria-label="Switch theme" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g><path class="moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
+<main class="case">
+
+  <header>
+    <a class="back" href="/">← softpixel</a>
+    <img class="app-icon" src="/assets/work/expressive-calendar/icon.webp" width="80" height="80" alt="">
+    <p class="kicker">Case study</p>
+    <h1>Expressive Calendar</h1>
+    <p class="lead">
+      A calendar for Android built with Material 3 Expressive: soft morphing
+      shapes, frosted glass and variable type, on top of the calendars already
+      on your phone.
+    </p>
+    <dl class="facts">
+      <div><dt>Platform</dt><dd>Android 8.0+</dd></div>
+      <div><dt>Stack</dt><dd>Kotlin · Compose</dd></div>
+      <div><dt>Role</dt><dd>Design &amp; build</dd></div>
+      <div><dt>Licence</dt><dd>Open source, MIT</dd></div>
+    </dl>
+    <ul class="links">
+      <li><a class="cta" href="https://play.google.com/store/apps/details?id=com.ndev.expressive.calendar">Get it on Google Play →</a></li>
+      <li><a href="https://github.com/softpixel-in/expressive-calendar">Source on GitHub</a></li>
+    </ul>
+  </header>
+
+  <div class="gallery" tabindex="0" role="region" aria-label="Screenshots">
+    <figure><img src="/assets/work/expressive-calendar/month.webp" width="540" height="1212" alt="Month view with today's events underneath"><figcaption>Month</figcaption></figure>
+    <figure><img src="/assets/work/expressive-calendar/week.webp" width="540" height="1212" alt="Week view with a timeline of events" loading="lazy"><figcaption>Week</figcaption></figure>
+    <figure><img src="/assets/work/expressive-calendar/day.webp" width="540" height="1212" alt="Day view with overlapping events side by side" loading="lazy"><figcaption>Day</figcaption></figure>
+    <figure><img src="/assets/work/expressive-calendar/agenda.webp" width="540" height="1212" alt="Agenda of the next six months" loading="lazy"><figcaption>Agenda</figcaption></figure>
+    <figure><img src="/assets/work/expressive-calendar/editor.webp" width="540" height="1212" alt="New event bottom sheet with Cancel and Save" loading="lazy"><figcaption>New event</figcaption></figure>
+    <figure><img src="/assets/work/expressive-calendar/settings.webp" width="540" height="1212" alt="Settings with colour themes and dark mode" loading="lazy"><figcaption>Settings</figcaption></figure>
+    <figure><img src="/assets/work/expressive-calendar/widgets.webp" width="540" height="1212" alt="Home-screen widgets page" loading="lazy"><figcaption>Widgets</figcaption></figure>
+    <figure><img src="/assets/work/expressive-calendar/month-dark.webp" width="540" height="1212" alt="Month view in dark mode" loading="lazy"><figcaption>Dark mode</figcaption></figure>
+  </div>
+
+  <section>
+    <h2>The idea</h2>
+    <p class="body">
+      Google introduced Material 3 Expressive with research concepts that feel
+      far livelier than the apps most of us use every day. We wanted a calendar
+      that actually looks and moves like those concepts, without asking anyone
+      to sign up for a new account or trust another cloud with their schedule.
+    </p>
+    <ul class="list">
+      <li><div><h3 class="title">Feel expressive, not stock</h3><p class="desc">Morphing shapes, springy press feedback, frosted glass and variable type, everywhere.</p></div></li>
+      <li><div><h3 class="title">Use the calendars people already have</h3><p class="desc">Google, Samsung and local calendars, with no account and no server of its own.</p></div></li>
+      <li><div><h3 class="title">Collect nothing</h3><p class="desc">No analytics, no ads, no trackers. The Play listing says "No data collected".</p></div></li>
+      <li><div><h3 class="title">Stay open source</h3><p class="desc">Anyone can read the code, build it themselves or send an improvement.</p></div></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Why build on Rayane Bouafia's design</h2>
+    <p class="body">
+      We didn't start the visual design from a blank canvas. The app is built on
+      <a class="inline" href="https://github.com/rbouaf/material-clock">Rayane Bouafia's Clock</a>,
+      a Jetpack Compose recreation of Google's unshipped Material 3 Expressive
+      research-concept clock, and its design system and theme code.
+    </p>
+    <ul class="list">
+      <li><div><h3 class="title">It's open source</h3><span class="tag">MIT</span><p class="desc">Most of what we make is open source, so we build on open work and give back the same way. The MIT licence let us adapt the theme code in the open, and Expressive Calendar is MIT too.</p></div></li>
+      <li><div><h3 class="title">The quality bar was already set</h3><span class="tag">Measured</span><p class="desc">Rayane's clock is real Compose code measured against Google's concept renders, not a mockup. Starting from it meant the calendar looked right from the first build.</p></div></li>
+      <li><div><h3 class="title">Time went into the calendar</h3><span class="tag">Focus</span><p class="desc">Shapes, palettes, the glass dock and press effects were already solved, so the work could go into sync, reminders, widgets and backup.</p></div></li>
+      <li><div><h3 class="title">Apps that feel like a family</h3><span class="tag">Consistency</span><p class="desc">The calendar shares the clock's dock, shapes and type, so the two sit naturally side by side on a phone.</p></div></li>
+    </ul>
+    <p class="note">
+      Rayane's copyright stays in the project's licence, the credit is shown in
+      the app's About screen, and the third-party notices spell out what came
+      from where.
+    </p>
+  </section>
+
+  <section>
+    <h2>What we built on top</h2>
+    <ul class="list">
+      <li><div><h3 class="title">Your calendars, no new cloud</h3><span class="tag">CalendarContract</span><p class="desc">Events are read and written through Android's own calendar provider, so they sync through the accounts already on the phone.</p></div></li>
+      <li><div><h3 class="title">Reminders that don't double up</h3><span class="tag">Notifications</span><p class="desc">Its own reminders with Snooze work even on phones with no other calendar app, like GrapheneOS. They turn off automatically when Google or Samsung Calendar already shows them, and exact alarms make a 10-minute snooze ring after 10 minutes.</p></div></li>
+      <li><div><h3 class="title">Holidays for any country</h3><span class="tag">Nager.Date</span><p class="desc">Public holidays for as many countries as you like, cached per country and year. A holiday shared by several countries shows once.</p></div></li>
+      <li><div><h3 class="title">Backup that round-trips</h3><span class="tag">.ics</span><p class="desc">Export to an .ics file and import from this app, Google Calendar or Thunderbird. Repeating events, time zones and reminders carry over, and re-importing never duplicates.</p></div></li>
+      <li><div><h3 class="title">Widgets with the app's own look</h3><span class="tag">Home screen</span><p class="desc">The month widget is drawn as a bitmap, the only way to get the cookie-shaped "today" marker and the app's font onto a home screen. Widgets follow the wallpaper colours and dark mode.</p></div></li>
+      <li><div><h3 class="title">Ten themes and true black</h3><span class="tag">Theming</span><p class="desc">Wallpaper-based dynamic colour, nine presets, an AMOLED mode and Google Sans Flex with optical sizing.</p></div></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Shipping</h2>
+    <p class="body">
+      Every pull request runs ktlint, unit tests and a debug build. A GitHub
+      Actions workflow builds each tagged release with R8 shrinking and attaches
+      the APK to GitHub Releases, and the Google Play build updates on its own.
+      The app uses the alpha Compose
+      BOM on purpose: stable Material 3 ships the expressive theming but not
+      the expressive components.
+    </p>
+  </section>
+
+  <section class="contact">
+    <h2>Work with us</h2>
+    <p class="big">Want an app that feels like this?</p>
+    <p class="lead">
+      We design and build Android, iOS and Flutter apps with the same care for
+      motion and detail. Tell us what you're building.
+    </p>
+    <a class="button" href="mailto:hello@softpixel.in?subject=Project%20enquiry">hello@softpixel.in</a>
+  </section>
+
+  <footer>
+    <span>© 2026 softpixel</span>
+    <a class="inline" href="/">More work</a>
+  </footer>
+
+</main>
+</body>
+</html>
